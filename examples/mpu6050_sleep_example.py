@@ -27,7 +27,7 @@ while True:
         time.sleep(0.010)
 
     # Next, set a slow cycle rate so the effect can be seen clearly.
-    mpu.cycle_Rate = adafruit_mpu6050.Rate.CYCLE_5_HZ
+    mpu.cycle_rate = adafruit_mpu6050.Rate.CYCLE_5_HZ
     # ensure that we're not sleeping or cycle won't work
     mpu.sleep = False
     # Finally, enable cycle mode
