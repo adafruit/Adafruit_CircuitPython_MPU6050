@@ -216,7 +216,7 @@ class MPU6050:
 
         self.reset()
 
-        self._sample_rate_divisor = 0
+        self.sample_rate_divisor = 0
         self._filter_bandwidth = Bandwidth.BAND_260_HZ
         self._gyro_range = GyroRange.RANGE_500_DPS
         self._accel_range = Range.RANGE_2_G
@@ -241,7 +241,7 @@ class MPU6050:
     _device_id = ROUnaryStruct(_MPU6050_WHO_AM_I, ">B")
 
     _reset = RWBit(_MPU6050_PWR_MGMT_1, 7, 1)
-    _signal_path_reset = RWBits(3, _MPU6050_SIG_PATH_RESET, 3)
+    _signal_path_reset = RWBits(3, _MPU6050_SIG_PATH_RESET, 0)
 
     _gyro_range = RWBits(2, _MPU6050_GYRO_CONFIG, 3)
     _accel_range = RWBits(2, _MPU6050_ACCEL_CONFIG, 3)
